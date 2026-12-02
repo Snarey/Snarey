@@ -1,4 +1,3 @@
-```
 # Finbarre Snarey
 
 **Tarot Historian & Researcher | Founder and Curator, British Tarot Archive**
@@ -109,6 +108,3 @@ My technical interests include developing tools for historical research, archiva
 Made in Beeston, Nottinghamshire, UK.
 
 © FJS 2026
-```
-
-[Edit your GitHub profile README](https://github.com/Snarey/Snarey/edit/main/README.md?utm_source=chatgpt.com)
